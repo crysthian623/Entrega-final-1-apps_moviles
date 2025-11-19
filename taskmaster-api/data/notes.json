@@ -1,0 +1,26 @@
+[
+  {
+    "id": "4cf59041-16d6-4177-be81-bee9a9900a3f",
+    "title": "Pagos",
+    "content": "Martes= 100\nmiercoles=120",
+    "category": "Trabajo",
+    "createdAt": "2025-11-19T02:30:44.403Z",
+    "userId": "5d29372e-eff5-47eb-90fd-4cfff04a6442"
+  },
+  {
+    "id": "6206097e-689e-466e-ae9f-089ebb3bbadc",
+    "title": "Hogar",
+    "content": "Pintar la casa de azul",
+    "category": "Ideas",
+    "createdAt": "2025-11-19T02:32:00.964Z",
+    "userId": "5d29372e-eff5-47eb-90fd-4cfff04a6442"
+  },
+  {
+    "id": "8c7ce603-e017-418a-a763-a8a8b6099389",
+    "title": "Listado",
+    "content": "tomates\nlechuga\nbananos",
+    "category": "Personal",
+    "createdAt": "2025-11-19T14:57:29.349Z",
+    "userId": "5d29372e-eff5-47eb-90fd-4cfff04a6442"
+  }
+]

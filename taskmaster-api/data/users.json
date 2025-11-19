@@ -1,0 +1,30 @@
+[
+  {
+    "id": "0fce65fc-a45d-442e-b4ef-60dbcf362d39",
+    "name": "Crysthian",
+    "email": "crys@gmail.com",
+    "password": "$2a$10$rQE31p/yAl3oyfdI.8xDSOUODjNb.73RPjLNrqCMIEFRcdpsya74q",
+    "createdAt": "2025-11-18T20:36:43.791Z"
+  },
+  {
+    "id": "7d343c30-c9b9-4bcf-ba75-fe5edf64087b",
+    "name": "Juan Brand",
+    "email": "brand@gmail.com",
+    "password": "$2a$10$yAtc41dvj9TiDFwnHXP72emYE1RacWRh7UbS92tWBuzDv5B2rwOuK",
+    "createdAt": "2025-11-18T21:56:31.050Z"
+  },
+  {
+    "id": "5d29372e-eff5-47eb-90fd-4cfff04a6442",
+    "name": "Steven Herrera",
+    "email": "steven@gmail.com",
+    "password": "$2a$10$8tQJtXWbxMAZTgfZwO6KB.wxvrp3K9HnYVr5qMPC/3Al.oyn.tKmC",
+    "createdAt": "2025-11-19T02:29:04.934Z"
+  },
+  {
+    "id": "c56a6c32-7967-455e-96f3-cb96aa02a9c8",
+    "name": "crysthian",
+    "email": "escobar@gmail.com",
+    "password": "$2a$10$1wd2vaulIvsHH9PGhzR0rekX44jz40HHRtjODt5g/.AZqOsC9YbM6",
+    "createdAt": "2025-11-19T02:46:32.678Z"
+  }
+]

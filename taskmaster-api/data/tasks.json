@@ -1,0 +1,42 @@
+[
+  {
+    "id": "6fd8830f-0173-46ba-9548-4d0a06550599",
+    "title": "Mi primera tarea",
+    "description": "Esta es una tarea de prueba",
+    "dueDate": "",
+    "priority": "HIGH",
+    "completed": true,
+    "createdAt": "2025-11-18T20:38:47.256Z",
+    "userId": "12345"
+  },
+  {
+    "id": "d20ce9e4-3be7-4090-becb-c9fae61e5c84",
+    "title": "Futbol",
+    "description": "Partido de futbol amistoso en la cancha River Play",
+    "dueDate": "23-11-2025",
+    "priority": "LOW",
+    "completed": false,
+    "createdAt": "2025-11-18T22:49:28.105Z",
+    "userId": "user-123"
+  },
+  {
+    "id": "3e6ccb33-2165-4c12-99b2-9e92bda611d0",
+    "title": "Trabajo de Apps",
+    "description": "Desarrollar una app movil que permita gestionar notas y taras",
+    "dueDate": "22-11-2025",
+    "priority": "HIGH",
+    "completed": false,
+    "createdAt": "2025-11-19T02:44:33.228Z",
+    "userId": "5d29372e-eff5-47eb-90fd-4cfff04a6442"
+  },
+  {
+    "id": "b8b31cef-9746-4b31-b435-60fbf3d4a16a",
+    "title": "hola",
+    "description": "trabajos",
+    "dueDate": "",
+    "priority": "MEDIUM",
+    "completed": false,
+    "createdAt": "2025-11-19T05:22:56.617Z",
+    "userId": "5d29372e-eff5-47eb-90fd-4cfff04a6442"
+  }
+]
